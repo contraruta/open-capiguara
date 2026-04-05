@@ -1,0 +1,81 @@
+number,set,emotion,prompt_addition,accessoire
+1,core,neutral,calm relaxed face,none
+2,core,grinning,big smile open mouth happy,none
+3,core,tears_of_joy,laughing crying tears joyful,tear drops
+4,core,heart_eyes,in love heart shaped eyes,hearts
+5,core,crying,sad single tear frowning,tear drop
+6,core,angry,furrowed brows grumpy red face,anger symbol
+7,core,party,celebrating excited,party hat horn
+8,core,sleeping,eyes closed peaceful zzz,sleep bubbles
+9,core,sunglasses,cool confident smirking,sunglasses
+10,core,thinking,hand on chin pondering,thought bubble
+11,core,sick,green tint unwell,thermometer
+12,core,mind_blown,shocked exploding head,explosion
+13,food,hungry,drooling wide eyes,drool drops
+14,food,delicious,licking lips satisfied,tongue out
+15,food,overfull,dizzy eyes bloated,spiral eyes
+16,food,birthday,excited party,birthday hat confetti
+17,food,cheers,happy toasting,beer mug
+18,food,coffee_mode,sleepy waking up,coffee cup
+19,food,chocoholic,blissful dreamy,chocolate
+20,food,diet_mode,determined slightly sad,salad leaf
+21,food,pizza_joy,ecstatic wide smile,pizza slice
+22,food,surprise_cake,shocked delighted,cake
+23,food,grill_master,proud confident,chef hat tongs
+24,food,sweet_sour,confused taste,lemon
+25,sport,football_fan,excited shouting,scarf football
+26,sport,swimmer,determined wet,swim goggles
+27,sport,runner,sweating exhausted,sweat drops
+28,sport,sleepy_after_sport,tongue out exhausted zzz,medal
+29,sport,winner,proud big smile,trophy
+30,sport,yoga,peaceful zen eyes closed,lotus flower
+31,sport,boxer,fierce angry,boxing gloves
+32,sport,cyclist,focused helmet,bike helmet
+33,sport,mountaineer,determined rugged,rope carabiner
+34,sport,dancer,happy musical,music notes
+35,sport,exhausted,tongue out dead eyes,stars circling
+36,sport,champion,triumphant regal,laurel wreath
+37,tech,coder,focused glasses nerd,glasses laptop
+38,tech,bug_found,shocked horrified,bug icon
+39,tech,deploy_success,relieved celebrating,green checkmark
+40,tech,wifi_down,angry frustrated,broken wifi symbol
+41,tech,battery_low,tired drained,low battery icon
+42,tech,ai_mode,glowing eyes futuristic,circuit pattern
+43,tech,hacker,hoodie mysterious,terminal green text
+44,tech,404_not_found,confused lost,question marks
+45,tech,gamer,intense competitive,gaming headset
+46,tech,vr_mode,amazed immersed,VR headset
+47,tech,crypto_loss,crying falling,red arrow down
+48,tech,open_source,happy generous free,heart plus code brackets
+49,weather,hot_spring,blissful steamy zen,steam water onsen
+50,weather,rainy_day,cozy content,umbrella rain drops
+51,weather,sunny,happy warm squinting,sun rays
+52,weather,freezing,shivering blue tint,snowflakes
+53,weather,windy,hair blown surprised,wind lines
+54,weather,rainbow,joyful colorful,rainbow arc
+55,weather,stargazing,dreamy looking up,stars moon
+56,weather,beach_day,relaxed sandy,sunglasses beach ball
+57,music,dj,cool headphones vibing,DJ headphones
+58,music,singer,singing mouth open,microphone
+59,music,guitarist,rocking intense,guitar
+60,music,drummer,energetic sticks up,drumsticks
+61,music,meditation,deep peace third eye,om symbol
+62,music,artist,creative paint splatter,beret paintbrush
+63,music,photographer,one eye closed focusing,camera
+64,music,bookworm,reading glasses focused,book glasses
+65,holidays,christmas,jolly festive,santa hat
+66,holidays,halloween,spooky playful,pumpkin
+67,holidays,valentine,loving blushing,hearts roses
+68,holidays,new_year,celebrating champagne,party hat glass
+69,holidays,easter,springtime bunny ears,bunny ears eggs
+70,holidays,carnival,wild colorful party,mask feathers
+71,holidays,oktoberfest,happy bavarian,lederhosen hat pretzel
+72,holidays,graduation,proud accomplished,mortarboard
+73,meta,invictus,unbreakable stoic powerful,crown fire
+74,meta,loop,meditative infinite recursive,infinity symbol
+75,meta,stoa,calm ancient philosophical,greek column
+76,meta,vero,truthful warm golden glow,golden aura
+77,meta,pirate,rebellious one eye,eye patch skull
+78,meta,astronaut,wonder space amazed,space helmet
+79,meta,superhero,powerful cape flowing,cape mask
+80,meta,capiguara_libre,FREE chains broken triumphant,broken chains fist up
